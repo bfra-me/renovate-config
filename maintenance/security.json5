@@ -2,7 +2,9 @@
   $schema: 'https://docs.renovatebot.com/renovate-schema.json',
   description: 'Automerge security updates to vulnerability alerts.',
   extends: [':enableVulnerabilityAlertsWithAdditionalLabel(security)'],
-  dependencyDashboardOSVVulnerabilitySummary: 'all',
+  dependencyDashboard: {
+    osvVulnerabilitySummary: 'all',
+  },
   osvVulnerabilityAlerts: true,
   vulnerabilityAlerts: {
     addLabels: ['automerge'],
